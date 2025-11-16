@@ -118,7 +118,6 @@
 )
 
 ;; Public functions - IP Creation & Management
-
 (define-public (create-ip-asset 
   (name (string-ascii 100)) 
   (description (string-ascii 500))
