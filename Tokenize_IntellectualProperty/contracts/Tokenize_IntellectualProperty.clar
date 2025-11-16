@@ -365,7 +365,6 @@
 )
 
 ;; Admin functions
-
 (define-public (deactivate-ip-asset (ip-id uint))
   (let
     (
