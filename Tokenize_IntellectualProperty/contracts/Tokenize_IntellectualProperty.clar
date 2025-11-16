@@ -254,7 +254,6 @@
 )
 
 ;; Governance Functions
-
 (define-public (create-proposal 
   (ip-id uint)
   (title (string-ascii 100))
