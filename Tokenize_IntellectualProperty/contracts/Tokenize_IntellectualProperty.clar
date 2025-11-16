@@ -63,7 +63,6 @@
   {proposal-id: uint, voter: principal}
   {vote: bool, weight: uint}
 )
-
 ;; Royalty tracking per IP
 (define-map ip-royalties
   {ip-id: uint, recipient: principal}
