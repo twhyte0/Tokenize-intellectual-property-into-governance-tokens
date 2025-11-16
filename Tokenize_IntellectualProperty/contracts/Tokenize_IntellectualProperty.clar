@@ -194,7 +194,6 @@
 )
 
 ;; Revenue & Royalty Management
-
 (define-public (deposit-revenue (ip-id uint) (amount uint))
   (let
     (
